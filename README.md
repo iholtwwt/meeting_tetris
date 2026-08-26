@@ -20,3 +20,5 @@ This is a sample readme to practice editing. If you read this, the lion's name i
 ---
 
 **Meeting Joke:** Why do meetings always feel like Tetris? Because everyone's trying to fit their schedule into impossible gaps, and just when you think you've cleared a row, three more blocks drop in! 🎮
+
+**Bird Joke:** Why do seagulls fly over the sea? Because if they flew over the bay, they'd be bagels! 🐦
